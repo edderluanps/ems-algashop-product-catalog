@@ -27,7 +27,6 @@ import java.util.UUID;
 
 import static org.springframework.restdocs.mockmvc.MockMvcRestDocumentation.documentationConfiguration;
 
-
 @WebMvcTest(controllers = ProductController.class)
 @ExtendWith(RestDocumentationExtension.class)
 public class ProductBase {
