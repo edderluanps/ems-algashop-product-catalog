@@ -2,6 +2,7 @@ package com.algaworks.algashop.product.catalog.infrastructure.persistence.produc
 
 import com.algaworks.algashop.product.catalog.application.PageModel;
 import com.algaworks.algashop.product.catalog.application.product.query.ProductDetailOutput;
+import com.algaworks.algashop.product.catalog.application.product.query.ProductFilter;
 import com.algaworks.algashop.product.catalog.application.product.query.ProductQueryService;
 import com.algaworks.algashop.product.catalog.application.product.query.ProductSummaryOutput;
 import com.algaworks.algashop.product.catalog.application.utility.Mapper;
@@ -27,6 +28,15 @@ public class ProductQueryServiceImpl implements ProductQueryService {
     }
 
     @Override
+    public PageModel<ProductSummaryOutput> filter(ProductFilter filter) {
+        return null;
+    }
+
+    @Override
+    public Object filter(int i, int i1) {
+        return null;
+    }
+
     public PageModel<ProductSummaryOutput> filter(Integer size, Integer number) {
         return null;
     }
