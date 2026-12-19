@@ -13,7 +13,6 @@ import org.apache.commons.lang3.StringUtils;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.mongodb.core.MongoOperations;
-
 import org.springframework.data.mongodb.core.query.Criteria;
 import org.springframework.data.mongodb.core.query.Query;
 import org.springframework.stereotype.Service;
@@ -79,11 +78,6 @@ public class CategoryQueryServiceImpl implements CategoryQueryService {
         }
 
         return query;
-    }
-
-    @Override
-    public PageModel<CategoryDetailOutput> filter(Integer size, Integer number) {
-        return null;
     }
 
     @Override

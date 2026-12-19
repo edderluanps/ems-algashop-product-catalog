@@ -7,6 +7,4 @@ import java.util.UUID;
 public interface ProductQueryService {
     ProductDetailOutput findById(UUID productId);
     PageModel<ProductSummaryOutput> filter(ProductFilter filter);
-
-    Object filter(int i, int i1);
 }
